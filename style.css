@@ -1,0 +1,498 @@
+body {
+    font-family: Readex Pro, sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #5A3270;
+    opacity: 85%;
+    color: #FFFFFF;
+    padding: 12px;
+    text-align: left;
+    font-size: 40px;
+    padding-left: 25px;
+    transition: opacity;
+    transition-duration: .5s;
+    top: 0;
+}
+
+header:hover {
+    opacity: 100%;
+}
+
+.animate__fadeIn {
+    display: inline-block;
+    margin: 0 0.5rem;
+    animation: fadeIn;
+    animation-duration: 1s;
+}
+
+nav {
+    float: right;
+    width: 53%;
+    padding: 8px;
+    align-items: center;
+    padding-top: 55px;
+}
+
+a {
+    text-decoration: none;
+    padding: 0px;
+    color: white;
+    text-align: center;
+}
+
+p {
+    font-size: 21px;
+    line-height: 2;
+}
+
+#text {
+    float: left;
+    margin-top: 0;
+    margin-right: 20px;
+}
+
+nav li {
+    display: inline-block;
+    padding-left: 25px;
+}
+
+nav li:hover {
+    text-shadow: 1px 1px 4px #C4AECF;
+}
+
+main {
+    padding-left: 18px;
+    float: left;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 120px;
+}
+
+h1 {
+    color: black;
+    font-size: 72px;
+    margin-bottom: 0px;
+    align-content: top;
+    transition: color;
+}
+
+h1:hover {
+    color: #5A3270;
+    transition-duration: .5s;
+}
+
+h1:not(:hover) {
+    color:black;
+    transition-duration: .5s;
+}
+
+#image-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+#image-container img {
+    width: calc(33.33% - 30px);
+    margin: 15px;
+    margin-top: 40px;
+    max-width: 125px;
+    height: auto;
+}
+
+footer {
+    background-color: #5A3270;
+    opacity: 85%;
+    color: white;
+    text-align: right;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    transition: opacity;
+    transition-duration: .5s;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer:hover {
+    opacity: 100%;
+}
+
+.footer-text {
+    padding-right: 25px;
+}
+
+footer button {
+    font-weight: bold;
+}
+
+.scroll-top-btn {
+    float: left;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+/*fitxa de Mel*/
+
+#mel {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#mel:hover {
+    border: 3px solid #AB7AC4;
+}
+
+#mel h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#mel h1:hover {
+    color: #AB7AC4;
+}
+
+#mel h1:not(:hover) {
+    color: black;
+}
+
+#mel ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#mel ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#mel img {
+    max-width: 100%;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-top: 20px;
+    align-self: flex-start;
+}
+
+/*fitxa de Mel*/
+
+/*fitxa de Lukas*/
+
+#lukas {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#lukas:hover {
+    border: 3px solid #4F7AA2;
+}
+
+#lukas h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#lukas h1:hover {
+    color: #4F7AA2;
+}
+
+#lukas h1:not(:hover) {
+    color: black;
+}
+
+#lukas ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#lukas ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#lukas img {
+    max-width: 100%;
+    margin-left: 120px;
+    margin-right: 35px;
+    margin-top: 10px;
+    align-self: flex-start;
+}
+
+/*fitxa de Lukas*/
+
+/*fitxa de Hana*/
+
+#hana {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#hana:hover {
+    border: 3px solid #3F9B6D;
+}
+
+#hana h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#hana h1:hover {
+    color: #3F9B6D;
+}
+
+#hana h1:not(:hover) {
+    color: black;
+}
+
+#hana ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#hana ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#hana img {
+    max-width: 100%;
+    margin-left: 120px;
+    margin-right: 40px;
+    margin-top: 23px;
+    align-self: flex-start;
+}
+
+/*fitxa de Hana*/
+
+/*fitxa de Gemma*/
+
+#gemma {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#gemma:hover {
+    border: 3px solid #DB5419;
+}
+
+#gemma h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#gemma h1:hover {
+    color: #DB5419;
+}
+
+#gemma h1:not(:hover) {
+    color: black;
+}
+
+#gemma ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#gemma ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#gemma img {
+    max-width: 100%;
+    margin-left: 135px;
+    margin-right: 45px;
+    margin-top: 23px;
+    align-self: flex-start;
+}
+
+/*fitxa de Gemma*/
+
+/*fitxa de Oliver*/
+
+#oliver {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#oliver:hover {
+    border: 3px solid #EAC52D;
+}
+
+#oliver h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#oliver h1:hover {
+    color: #EAC52D;
+}
+
+#oliver h1:not(:hover) {
+    color: black;
+}
+
+#oliver ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#oliver ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#oliver img {
+    max-width: 100%;
+    margin-left: 140px;
+    margin-right: 50px;
+    margin-top: 28px;
+    align-self: flex-start;
+}
+
+/*fitxa de Oliver*/
+
+/*fitxa de Carmen*/
+
+#carmen {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 38px 20px 0px 10px;
+    padding: 20px;
+    border: 3px solid grey;
+    box-sizing: border-box;
+}
+
+#carmen:hover {
+    border: 3px solid #AC1D39;
+}
+
+#carmen h1 {
+    margin-top: 0;
+    font-size: 80px;
+}
+
+#carmen h1:hover {
+    color: #AC1D39;
+}
+
+#carmen h1:not(:hover) {
+    color: black;
+}
+
+#carmen ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#carmen ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#carmen img {
+    max-width: 100%;
+    margin-left: 165px;
+    margin-right: 40px;
+    margin-top: 25px;
+    align-self: flex-start;
+}
+
+/*fitxa de Carmen*/
+
+.image {
+    display: inline-block;
+    width: 100%;
+    align-content: center;
+}
+
+.image img {
+    width: 250px;
+    height: 250px;
+}
+
+#historia-text {
+    align-content: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#historia-text p {
+    font-size: 26px;
+}
+
+#historia-text h1 {
+    margin-top: 5px;
+}
+
+.images p {
+    font-size: 24px;
+    margin-top: 10px;
+    line-height: 36px;
+}
+
+.images {
+    display: flex;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.rrss {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.rrss img {
+    width: 280px;
+    height: 280px;
+    margin-right: 50px;
+    margin-top: 60px;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: transform 0.3s ease;
+}
+
+.rrss img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
